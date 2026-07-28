@@ -18,11 +18,8 @@
 # print("account = ",acc ,"id = ", id, "name = ",name)
 # print(name)
 
-acc_1 = 837982758
-print(acc_1)
+# acc_1 = 837982758
+# print(acc_1)
 
 # data types- can be created in different types - 45 is an integer DT - 23.5 is a float decimal DT - root is a strint DT.
-
-a = 78 
-Name = ""
 
